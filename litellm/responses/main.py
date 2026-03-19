@@ -1115,6 +1115,7 @@ def responses(
                 stream=stream,
                 extra_headers=extra_headers,
                 extra_body=extra_body,
+                allowed_openai_params=allowed_openai_params,
                 **kwargs,
             )
 
