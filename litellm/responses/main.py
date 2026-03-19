@@ -648,6 +648,7 @@ def responses(
                 _is_async=_is_async,
                 stream=stream,
                 extra_headers=extra_headers,
+                allowed_openai_params=allowed_openai_params,
                 **kwargs,
             )
 
